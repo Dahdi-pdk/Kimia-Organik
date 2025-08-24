@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "29b893502f6178a5",
+    "type": "split",
+    "children": [
+      {
+        "id": "e4d278ca45472423",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "acdae66db9c0e2f6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "2ef2a9b4c6062421",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tutorial Grok Java/WebView.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "WebView"
+            }
+          },
+          {
+            "id": "b0f606b81439a33f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bab1 Dasar kimia Organik.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bab1 Dasar kimia Organik"
+            }
+          },
+          {
+            "id": "316e8472457bd3f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "alkena rdkit plot.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "alkena rdkit plot"
+            }
+          },
+          {
+            "id": "0c15fe98eb536d1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bab II Ikatan Kimia organik.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bab II Ikatan Kimia organik"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ebf02f1dab0922e0",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "42e61001c3cd4c0a",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "2c42ef3f3ca6c777",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "b61d698bfabc9574",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "cdc199da254d3840",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "e90e9ae7eb54ad55",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "cdf6524747b5b955",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Bab1 Dasar kimia Organik.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "c2b6bec904c34790",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Untitled.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "2d84bf59cbab0e57",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Untitled.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "0c15fe98eb536d1e",
+  "lastOpenFiles": [
+    "Bab II Ikatan Kimia organik.md",
+    "Bab1 Dasar kimia Organik.md",
+    "alkena rdkit plot.md",
+    "ES import js modules.md",
+    "Untitled",
+    "Tutorial Grok Java/WebView.md",
+    "Tutorial Grok Java/Cara menggunakan library.md",
+    "Tutorial Grok Java/Komunikasi JavaJavascript, ChatGPT -v.md",
+    "Tutorial Grok Java/Text View.md",
+    "Tutorial Grok Java/Style 2.md",
+    "Tutorial Grok Java/Styles.xml.md",
+    "Tutorial Grok Java/list view.md",
+    "Tutorial Grok Java/cara membuat aplikasi android teks editor.md",
+    "Tutorial Grok Java/Cara menggunakan widget.md",
+    "Python docx/Memulai Python docx.md",
+    "Python docx/Pengenalan RDKit.md",
+    "Untitled.md",
+    "Python docx",
+    "Tutorial Grok Java/View.md",
+    "Untitled 1.md",
+    "Tutorial Grok Java/Layout Inflater.md",
+    "Tutorial Grok Java/Android Manifest.md",
+    "Tutorial Grok Java/Android Manifest 2.md",
+    "Tutorial Grok Java/Obb dan data.md",
+    "Tutorial Grok Java/Asset.md",
+    "Tutorial Grok Java/colors.xml.md",
+    "Tutorial Grok Java/String.xml.md",
+    "Tutorial Grok Java/Untitled",
+    "Tutorial Grok Java/T_01.md"
+  ]
+}

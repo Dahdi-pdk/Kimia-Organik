@@ -1,0 +1,181 @@
+{
+  "main": {
+    "id": "5e1ed6ce2b78fec6",
+    "type": "split",
+    "children": [
+      {
+        "id": "eccbae2fe21fd429",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc787104a2f9e928",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kimia Organik/Bab2 Ikatan Kimia organik.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bab2 Ikatan Kimia organik"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e7d97164fbbe8dfe",
+    "type": "split",
+    "children": [
+      {
+        "id": "3c273223aa65fa2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6bbe61855f44bf87",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "eede4ece9c039cb8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b4e14a1b981ed6c8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "58032171389aa452",
+    "type": "split",
+    "children": [
+      {
+        "id": "73c7c7ce93dc49fe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b299e018f9480738",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Kimia Organik/Bab2 Ikatan Kimia organik.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Bab2 Ikatan Kimia organik"
+            }
+          },
+          {
+            "id": "5f4cd224aff9a191",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Kimia Organik/Bab2 Ikatan Kimia organik.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Bab2 Ikatan Kimia organik"
+            }
+          },
+          {
+            "id": "d284d2c39d5b3202",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "52b02013d62dd520",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Kimia Organik/Bab2 Ikatan Kimia organik.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Bab2 Ikatan Kimia organik"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6bbe61855f44bf87",
+  "lastOpenFiles": [
+    "Chempy, Deepseek.md",
+    "Kimia Organik/Bab2 Ikatan Kimia organik.md",
+    "Kimia Organik/Bab1 Dasar kimia Organik.md",
+    "Kimia Organik",
+    "alkena rdkit plot.md",
+    "Untitled.base"
+  ]
+}
